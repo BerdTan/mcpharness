@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment files
+.env
+.env.*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data
+config/logs/
+data/
+
+# Ignore uploads and database (if not needed)
+data/uploads/
+data/database/
+
+# Others
+*.sqlite3
+*.db
+
+# Node modules (if any)
+node_modules/
+
+# Test output
+*.coverage
+coverage/
+
+# Ignore examples and docs if not needed
+examples/
+docs/
+project-docs/
